@@ -18,7 +18,7 @@ Completed military service **May 2024 – Feb 2026** (ROK Air Force).
 
 - **[WACV 2025]** *Enhancing Visual Classification using Comparative Descriptors* — co-author
   Code (official, co-maintained): [Comparative-CLIP](https://github.com/seok-AI/Comparative-CLIP) · upstream: [hankyeol/Comparative-CLIP](https://github.com/hankyeol/Comparative-CLIP)
-- Current: vision-based RL for multi-agent interaction (Physical AI, diffusion policies, SMPL-X)
+- Current: Portable Humanoid Whole-Body Data Collection System Development and Imitation Learning Policy Training (Physical AI, VLA)
 
 ### 🏆 AI Competitions — 6 finishes, 4 on the podium
 
