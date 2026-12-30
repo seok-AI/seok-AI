@@ -1,26 +1,38 @@
-## Hi, I'm Wonseok Choi 👋
+# Wonseok Choi
 
-AI undergrad @ **University of Seoul** (GPA 4.1 / 4.5, Major 4.08 / 4.5)
+**Incoming M.S. Student in Artificial Intelligence (KT-sponsored)** · [POSTECH CV Lab](https://cvlab.postech.ac.kr/)  
+Joining Prof. Suha Kwak’s lab in January 2027 · M.S. starts in March 2027
 
-Undergraduate Research intern @ **PIER Lab, KIST** (Dr. Keun-woo Jang)
+I’m interested in robot learning, especially vision-language-action models and humanoid robotics.
 
-Previously @ **Computer Vision Lab, KU** (Prof. Sang-pil Kim) @ **RCV Lab, UoS** (Prof. Ji-Young Jung) · **MLAI Lab, UoS** (Prof. Kyung-Woo Song)
+[Website](https://seok-ai.github.io/) · [CV](https://seok-ai.github.io/wonseok_choi_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/wonseokchoi-ai/) · [Email](mailto:wonseok.choi@uos.ac.kr)
 
-Completed military service **May 2024 – Feb 2026** (ROK Air Force).
+## Robot learning
 
-📄 [Notion Portfolio](https://choiwonseok.notion.site/portfolio) ·
-💼 [LinkedIn](https://www.linkedin.com/in/wonseokchoi-ai/) ·
-📊 [Dacon](https://dacon.io/myprofile/463100/home) ·
-✉️ [wonseok.choi@kist.re.kr](mailto:wonseok.choi@kist.re.kr)
----
+Undergraduate Research Intern · [PIER Lab, KIST](https://pier-lab.kr/) · Jun–Dec 2026
 
-### 🔬 Research
+- **Igris-C** · Worked with Robros to stabilize whole-body teleoperation for reliable motion data collection.
+- **Unitree G1** · Helped transfer a stair-climbing policy from simulation to the robot.
+- **Franka** · Tested vision-language-action policies in simulation and on a Franka arm to study how visual encoders distinguish robot actions.
 
-- **[WACV 2025]** *Enhancing Visual Classification using Comparative Descriptors* — co-author
-  Code (official, co-maintained): [Comparative-CLIP](https://github.com/seok-AI/Comparative-CLIP) · upstream: [hankyeol/Comparative-CLIP](https://github.com/hankyeol/Comparative-CLIP)
-- Current: Portable Humanoid Whole-Body Data Collection System Development and Imitation Learning Policy Training (Physical AI, VLA)
+**Demos** · [G1 whole-body teleoperation with PICO](https://youtu.be/mH7Cl8D0gdQ) · [Language-guided cup hanging with Franka](https://youtu.be/1UGTUN5sOFA)
 
-### 🏆 AI Competitions — 6 finishes, 4 on the podium
+## Publications and submissions
+
+**[Do Pretrained Visual Encoders Discriminate Robot Actions?](https://seok-ai.github.io/#kroc-2027)**  
+N. Kim, **W. Choi**, D. Kim, and K. Jang · Submitted to KRoC 2027
+
+**[Enhancing Visual Classification using Comparative Descriptors](https://seok-ai.github.io/#wacv-2025)**  
+H. Lee, G. Seo, **W. Choi**, G. Jung, K. Song, and J. Jung · Published at WACV 2025
+
+[PDF](https://arxiv.org/pdf/2411.05357) · [arXiv](https://arxiv.org/abs/2411.05357) · [Code](https://github.com/seok-AI/Comparative-CLIP) · [Upstream](https://github.com/hankyeol/Comparative-CLIP)
+
+## Honors and competitions
+
+I received the Seoul Mayor’s Scholarship in 2026 and placed first in the AICOSS Hackathon and DACON’s calorie prediction competition. [DACON profile](https://dacon.io/myprofile/463100/home)
+
+<details>
+<summary>All six results and repositories</summary>
 
 | Year | Competition | Rank | Repo |
 |------|-------------|------|------|
@@ -31,10 +43,10 @@ Completed military service **May 2024 – Feb 2026** (ROK Air Force).
 | 2023 | Samsung AI Challenge — Image Quality Assessment | 7th / 57 | [Image-Quality-Assessment](https://github.com/seok-AI/Image-Quality-Assessment) |
 | 2024 | AICOSS Hackathon — Satellite Multi-label Classification | **1st / 44** · *UoS President's Award* | [2023-AICOSS](https://github.com/seok-AI/2023-AICOSS) |
 
-### 🧰 Stack
+</details>
 
-`Python` · `PyTorch` · `TensorFlow` · `NumPy` / `Pandas`
-`Linux` · `tmux` · `slurm` · `SSH` · `conda` · `wandb` · `Git` · `vLLM` · `CUDA`
+## Tools
 
+`Python` · `PyTorch` · `C++` · `Isaac Lab` · `MuJoCo` · `Isaac Gym` · `Isaac Sim` · `Linux`
 
-
+[Full research experience](https://seok-ai.github.io/#experience) · [Notion portfolio](https://choiwonseok.notion.site/portfolio)
