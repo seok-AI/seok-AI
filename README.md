@@ -27,7 +27,10 @@ H. Lee, G. Seo, **W. Choi**, G. Jung, K. Song, and J. Jung · WACV 2025
 
 ## Honors and competitions
 
-I received the Seoul Mayor’s Scholarship in 2026 and placed first in the AICOSS Hackathon and DACON’s calorie prediction competition. [DACON profile](https://dacon.io/myprofile/463100/home)
+- **2027** · KT Graduate Scholarship, KT Corporation
+- **2026** · Seoul Mayor’s Scholarship, University of Seoul
+
+I placed first in the AICOSS Hackathon and DACON’s calorie prediction competition. [DACON profile](https://dacon.io/myprofile/463100/home)
 
 <details>
 <summary>All six results and repositories</summary>
