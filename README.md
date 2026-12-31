@@ -22,12 +22,8 @@ Undergraduate Research Intern 路 [PIER Lab, KIST](https://pier-lab.kr/) 路 Jun鈥
 **[Do Pretrained Visual Encoders Discriminate Robot Actions? A Filter-Based Visuomotor Policy](https://seok-ai.github.io/#kroc-2027)**  
 N. Kim, **W. Choi**, D. Kim, and K. Jang 路 KRoC 2027
 
-[Abstract](https://kros.org/Admin/Conference/PopAbstractView.asp?nNO=6036&CODE=CC20260604) 路 [Program](https://kros.org/Session/SessionViewDetail.asp?sNO=221&sRommNm=%B4%D9%C0%CC%BE%C6%B8%F3%B5%E5&cNo=105&AC=1)
-
 **[Enhancing Visual Classification using Comparative Descriptors](https://seok-ai.github.io/#wacv-2025)**  
-H. Lee, G. Seo, **W. Choi**, G. Jung, K. Song, and J. Jung 路 Published at WACV 2025
-
-[PDF](https://arxiv.org/pdf/2411.05357) 路 [arXiv](https://arxiv.org/abs/2411.05357) 路 [Code](https://github.com/seok-AI/Comparative-CLIP) 路 [Upstream](https://github.com/hankyeol/Comparative-CLIP)
+H. Lee, G. Seo, **W. Choi**, G. Jung, K. Song, and J. Jung 路 WACV 2025
 
 ## Honors and competitions
 
