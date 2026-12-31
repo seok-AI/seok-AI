@@ -17,10 +17,12 @@ Undergraduate Research Intern 路 [PIER Lab, KIST](https://pier-lab.kr/) 路 Jun鈥
 
 **Demos** 路 [G1 whole-body teleoperation with PICO](https://youtu.be/mH7Cl8D0gdQ) 路 [Language-guided cup hanging with Franka](https://youtu.be/1UGTUN5sOFA)
 
-## Publications and submissions
+## Publications
 
-**[Do Pretrained Visual Encoders Discriminate Robot Actions?](https://seok-ai.github.io/#kroc-2027)**  
-N. Kim, **W. Choi**, D. Kim, and K. Jang 路 Submitted to KRoC 2027
+**[Do Pretrained Visual Encoders Discriminate Robot Actions? A Filter-Based Visuomotor Policy](https://seok-ai.github.io/#kroc-2027)**  
+N. Kim, **W. Choi**, D. Kim, and K. Jang 路 KRoC 2027 路 Poster MP4-53
+
+[Abstract](https://kros.org/Admin/Conference/PopAbstractView.asp?nNO=6036&CODE=CC20260604) 路 [Program](https://kros.org/Session/SessionViewDetail.asp?sNO=221&sRommNm=%B4%D9%C0%CC%BE%C6%B8%F3%B5%E5&cNo=105&AC=1)
 
 **[Enhancing Visual Classification using Comparative Descriptors](https://seok-ai.github.io/#wacv-2025)**  
 H. Lee, G. Seo, **W. Choi**, G. Jung, K. Song, and J. Jung 路 Published at WACV 2025
