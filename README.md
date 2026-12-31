@@ -20,7 +20,7 @@ Undergraduate Research Intern 路 [PIER Lab, KIST](https://pier-lab.kr/) 路 Jun鈥
 ## Publications
 
 **[Do Pretrained Visual Encoders Discriminate Robot Actions? A Filter-Based Visuomotor Policy](https://seok-ai.github.io/#kroc-2027)**  
-N. Kim, **W. Choi**, D. Kim, and K. Jang 路 KRoC 2027 路 Poster MP4-53
+N. Kim, **W. Choi**, D. Kim, and K. Jang 路 KRoC 2027
 
 [Abstract](https://kros.org/Admin/Conference/PopAbstractView.asp?nNO=6036&CODE=CC20260604) 路 [Program](https://kros.org/Session/SessionViewDetail.asp?sNO=221&sRommNm=%B4%D9%C0%CC%BE%C6%B8%F3%B5%E5&cNo=105&AC=1)
 
