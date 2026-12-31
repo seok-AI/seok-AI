@@ -1,11 +1,11 @@
 # Wonseok Choi
 
-**Incoming M.S. Student in Artificial Intelligence (KT-sponsored)** · [POSTECH CV Lab](https://cvlab.postech.ac.kr/)  
-Joining Prof. Suha Kwak’s lab in January 2027 · M.S. starts in March 2027
+**Incoming M.S. Student in Artificial Intelligence** · [POSTECH CV Lab](https://cvlab.postech.ac.kr/)  
+Advisor: Prof. Suha Kwak
 
 I’m interested in robot learning, especially vision-language-action models and humanoid robotics.
 
-[Website](https://seok-ai.github.io/) · [CV](https://seok-ai.github.io/wonseok_choi_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/wonseokchoi-ai/) · [Email](mailto:wonseok.choi@uos.ac.kr)
+[Website](https://seok-ai.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=VYQzVrIAAAAJ) · [CV](https://seok-ai.github.io/wonseok_choi_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/wonseokchoi-ai/) · [Email](mailto:wonseok.choi@uos.ac.kr)
 
 ## Robot learning
 
@@ -47,4 +47,4 @@ I received the Seoul Mayor’s Scholarship in 2026 and placed first in the AICOS
 
 `Python` · `PyTorch` · `C++` · `Isaac Lab` · `MuJoCo` · `Isaac Gym` · `Isaac Sim` · `Linux`
 
-[Full research experience](https://seok-ai.github.io/#experience) · [Notion portfolio](https://choiwonseok.notion.site/portfolio)
+[Full research experience](https://seok-ai.github.io/#experience)
